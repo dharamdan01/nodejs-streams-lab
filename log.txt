@@ -1,0 +1,6 @@
+Hello welcome to the mini funny streams project 
+# pipeline method
+# transform stream
+# read stream
+# write stream
+# data in chunks

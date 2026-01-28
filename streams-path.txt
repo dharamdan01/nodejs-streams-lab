@@ -1,0 +1,23 @@
+[+] Inroduction
+
+[+] Streams are Only for streaming videos/audios.
+
+[+] Understanding streams and buffers
+
+[+] create http server
+
+[+] Downloading big files from server (a good way and bad way)
+
+[+] Copy files one file system (a good way and a bad way)
+
+[+] Create custom streams (Readable / Writable / Transform)
+
+[+] String processing (a good way and a bad way)
+
+[+] Pipes
+
+[+] Types of streams
+
+[-] Object mode in streams
+
+[+] Handle errors in stream
